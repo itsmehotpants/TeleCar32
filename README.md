@@ -7,6 +7,11 @@ Naman Agrawal (23UME535) · Mayank Goyal (23UME531)
 Under guidance of Dr. Mohit Makkar & Mr. Udayveer Singh
 
 ---
+## Demo
+
+[![TeleCar32 Demo](https://img.youtube.com/vi/7c__fGaKLuQ/0.jpg)](https://www.youtube.com/watch?v=7c__fGaKLuQ)
+
+---
 
 ## Screenshots
 
