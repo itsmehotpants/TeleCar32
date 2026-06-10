@@ -1,4 +1,4 @@
-# ESP32 Smart Transport System
+# TeleCar32
 
 > A Wi-Fi controlled robotic vehicle with real-time sensor monitoring, calibrated accident detection, and cloud telemetry — served entirely as a PWA from the ESP32 itself. No app install required.
 
