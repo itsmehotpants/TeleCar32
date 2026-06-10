@@ -1,0 +1,20 @@
+# Secret credentials — never commit this
+secrets.h
+SmartTransport/secrets.h
+
+# Arduino build artifacts
+build/
+*.elf
+*.bin
+*.map
+*.hex
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
